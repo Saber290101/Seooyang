@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#E85D8A">
-<title>Lớp tiếng Trung cô Seooyang • HSK 3.0 Cấp 1</title>
+<title>Lớp tiếng Trung cô 黄阳 • HSK 3.0 Cấp 1</title>
 <meta name="claude:search" content="Trang web lớp học tiếng Trung HSK 3.0 cấp 1 của một cô giáo, phong cách dễ thương màu hồng với linh vật gấu trúc. Có bài nhập môn phiên âm với ghi âm mẫu. Học sinh nhập tên và mã lớp, ôn từ vựng bằng flashcard lật thẻ có phát âm, rồi làm bài nghe, chọn nghĩa, điền từ, sắp xếp câu và phần viết. Có trang xem bài đã nộp và trang giáo viên để nhập bài và nhận xét.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -278,7 +278,7 @@ const CONFIG = Object.assign({
   API_URL: "",                // link Ứng dụng web Google Apps Script (để trống = chế độ một máy)
   CLASS_CODE: "SEOYANG",      // mã lớp (chỉ dùng ở chế độ một máy)
   TEACHER_CODE: "GV2026",     // mã giáo viên (chỉ dùng ở chế độ một máy)
-  NICK: "Seooyang"
+  NICK: "黄阳"
 }, window.SY_CONFIG||{});
 
 /* ================= DỮ LIỆU HSK1 =================
@@ -702,8 +702,8 @@ const FIN_GROUPS=[["an","ang","en","eng"],["in","ing","ian","iang"],["uan","un",
 const SANDHI_Q=[["你好","ní hǎo",["ní hǎo","nǐ hǎo","nì hǎo","nī hǎo"]],["可以","kéyǐ",["kéyǐ","kěyǐ","kèyǐ","kěyí"]],["一天","yì tiān",["yì tiān","yī tiān","yí tiān","yǐ tiān"]],["一件","yí jiàn",["yí jiàn","yī jiàn","yì jiàn","yǐ jiàn"]],["不是","bú shì",["bú shì","bù shì","bū shì","bǔ shì"]],["不去","bú qù",["bú qù","bù qù","bū qù","bǔ qù"]],["我很好","wǒ hén hǎo",["wǒ hén hǎo","wǒ hěn hǎo","wǒ hèn hǎo","wó hěn hǎo"]],["一年","yì nián",["yì nián","yí nián","yī nián","yǐ nián"]]];
 
 /* Lời nhắn của Gấu Trúc Bông */
-const LOVE = ["Cô giáo Seooyang dạy giỏi nhất luôn 💕","Dạy xong nhớ uống nước, nghỉ ngơi nha cô giáo của anh 🍵","Học trò ngoan là nhờ cô giáo xinh 😚","我爱你 — anh luôn ủng hộ em 💗","Hôm nay em vất vả rồi, anh tự hào về em lắm 🥰","加油, cô giáo Seooyang! ✨","Lớp của em đông dần rồi kìa, giỏi quá 🌸","Mệt thì nhắn anh nha, anh mua trà sữa cho 🧋","Chấm bài xong nhớ đi ngủ sớm nha 🌙","Cô giáo nghiêm khắc trên lớp, dễ thương với anh thôi nhé 😆"];
-const CHEER = ["Hôm nay học 5 từ thôi cũng giỏi lắm rồi 🌸","加油! (jiāyóu = cố lên!) ✨","Sai cũng không sao, làm lại là nhớ ngay 💪","Cô Seooyang tin em làm được! 🐼","Mỗi ngày một chút là thành công 🌷","Nhớ đọc to theo phát âm mẫu nha 🔊","Làm xong nhớ bấm Nộp bài để cô chấm nhé 💌","Học phiên âm thật chắc thì sau này nói chuẩn lắm đó 🎧"];
+const LOVE = ["Cô giáo 黄阳 dạy giỏi nhất luôn 💕","Dạy xong nhớ uống nước, nghỉ ngơi nha cô giáo của anh 🍵","Học trò ngoan là nhờ cô giáo xinh 😚","我爱你 — anh luôn ủng hộ em 💗","Hôm nay em vất vả rồi, anh tự hào về em lắm 🥰","加油, cô giáo 黄阳! ✨","Lớp của em đông dần rồi kìa, giỏi quá 🌸","Mệt thì nhắn anh nha, anh mua trà sữa cho 🧋","Chấm bài xong nhớ đi ngủ sớm nha 🌙","Cô giáo nghiêm khắc trên lớp, dễ thương với anh thôi nhé 😆"];
+const CHEER = ["Hôm nay học 5 từ thôi cũng giỏi lắm rồi 🌸","加油! (jiāyóu = cố lên!) ✨","Sai cũng không sao, làm lại là nhớ ngay 💪","Cô 黄阳 tin em làm được! 🐼","Mỗi ngày một chút là thành công 🌷","Nhớ đọc to theo phát âm mẫu nha 🔊","Làm xong nhớ bấm Nộp bài để cô chấm nhé 💌","Học phiên âm thật chắc thì sau này nói chuẩn lắm đó 🎧"];
 const PUNCT = /^[，。！？、；：,.!?]$/;
 
 /* ================= LƯU TRỮ ================= */
@@ -781,7 +781,7 @@ function header(){
   let nav="";
   if(ROUTE.teacher){nav=`<button class="pill ${v==="teacher"||v==="tdetail"?"on":"soft"}" onclick="go('teacher',{teacher:true})">Lớp học</button><button class="pill ghost" onclick="TCODE=null;TDATA=null;try{sessionStorage.removeItem('sy_tc')}catch(e){};go('login')">Thoát</button>`}
   else if(u){nav=`<button class="pill ${v==="home"||v==="review"||v==="ex"||v==="intro"?"on":"soft"}" onclick="go('home')">Bài học</button><button class="pill ${v.startsWith("g")?"on":"soft"}" onclick="go('games')">Trò chơi</button><button class="pill ${v==="subs"||v==="result"?"on":"soft"}" onclick="go('subs')">Đã nộp</button><button class="icon" title="Âm thanh" onclick="DB.sound=DB.sound===false;save();header();snd('pop')">${DB.sound===false?"🔇":"🔊"}</button><button class="pill ghost" onclick="logout()">🐼<span class="nm"> ${esc(u.name)}</span></button>`}
-  $("#hdr").innerHTML=`<div class="brand" onclick="go(DB.user?'home':'login')"><div class="logo zh">汉</div><span>Lớp cô Seooyang</span></div><div class="nav">${nav}</div>`;
+  $("#hdr").innerHTML=`<div class="brand" onclick="go(DB.user?'home':'login')"><div class="logo zh">汉</div><span>Lớp cô 黄阳</span></div><div class="nav">${nav}</div>`;
 }
 async function logout(){const i=await modal(`<div style="font-size:40px">🐼</div><h3 style="margin:6px 0">Đăng xuất nhé?</h3><p class="small">${ONLINE()?"Bài đã nộp vẫn được lưu ở lớp của cô.":"Bài làm vẫn được lưu trên máy này."}</p>`,[{t:"Ở lại"},{t:"Đăng xuất",c:"pri"}]);if(i===1){DB.user=null;save();go("login")}}
 function render(){header();const f=V[ROUTE.v]||V.login;$("#app").innerHTML="";f()}
